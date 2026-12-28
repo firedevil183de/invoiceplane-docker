@@ -285,7 +285,7 @@ jobs:
 
       - name: Create GitHub Release for ${{ matrix.version }}
         if: github.event_name != 'pull_request'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: v${{ matrix.version }}
           name: InvoicePlane Docker v${{ matrix.version }}
